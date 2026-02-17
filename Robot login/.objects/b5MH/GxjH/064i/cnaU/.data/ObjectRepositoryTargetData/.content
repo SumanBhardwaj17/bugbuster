@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TtegroCBxkCAhOupV4s4Pg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="opensource-demo.orangehrmlive.com/web/index.php/auth/login" CVScreenId="e1680188-6394-4492-b0e8-fdd2d3d2f515" CvElementArea="322, 470, 458, 47" CvType="InputBox" DesignTimeRectangle="324, 471, 455, 45" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl name='username' matching:name='fuzzy' fuzzylevel:name='0.0' tag='INPUT' placeholder='Username' /&gt;" Guid="7ba8787e-9496-4312-83a7-aee9c6ad0fab" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='OrangeHRM' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e1680188-6394-4492-b0e8-fdd2d3d2f515" CvTextArea="343, 451, 56, 11" CvTextArgument="Username" CvType="Text" DesignTimeRectangle="344, 449, 55, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='oxd-label' aaname='Username' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Username' /&gt;" Guid="353c2190-0b5a-4721-993d-d6e7052f515a" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f4a9750ea7169d2b831c46ff72515c0b.png" xmlns="">0DWnrCS20SUCSAyEVJab1wQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

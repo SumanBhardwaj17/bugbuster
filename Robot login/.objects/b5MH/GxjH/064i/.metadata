@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge OrangeHRM",
+  "Type": "Screen",
+  "Id": "064i2155ikGDuBFBOVMhIA",
+  "Reference": "SHCx3x3IHkGRQB_xMeCYcw/064i2155ikGDuBFBOVMhIA",
+  "ParentRef": "SHCx3x3IHkGRQB_xMeCYcw/GxjHwlR1lEa6nGG0W2156g",
+  "Created": "2026-02-06T09:49:28.4544886Z",
+  "Updated": "2026-02-06T09:49:28.4544886Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

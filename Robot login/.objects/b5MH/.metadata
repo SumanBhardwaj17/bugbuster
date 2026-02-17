@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge OrangeHRM",
+  "Type": "App",
+  "Id": "b5MHMD5u2EapfsKQElD4Pg",
+  "Reference": "SHCx3x3IHkGRQB_xMeCYcw/b5MHMD5u2EapfsKQElD4Pg",
+  "Created": "2026-02-06T09:49:28.29356Z",
+  "Updated": "2026-02-06T09:49:28.29356Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

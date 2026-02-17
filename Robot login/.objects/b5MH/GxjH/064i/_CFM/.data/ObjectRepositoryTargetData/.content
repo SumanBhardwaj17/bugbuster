@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hu1TdpqaCUuJIbmZPBqN9w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="opensource-demo.orangehrmlive.com/web/index.php/auth/login" CVScreenId="b3ba2146-c8e2-4155-b30c-86905ff2007b" CvElementArea="325, 631, 454, 50" CvTextArea="532, 648, 37, 16" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="324, 633, 455, 46" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname=' Login ' type='submit' /&gt;" Guid="e8ea2741-902f-4bba-9f87-69035461d4f3" ScopeSelectorArgument="&lt;html app='msedge.exe' title='OrangeHRM' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="9eb20537601c04446643a96da3314e11.png" xmlns="">0FXZFr5g3K0KmMBoOzkqwqw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
